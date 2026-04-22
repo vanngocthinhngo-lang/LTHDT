@@ -1,0 +1,14 @@
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\bin\Debug\net10.0\BaiTapGenericCollectionNgay18_3.exe
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\bin\Debug\net10.0\BaiTapGenericCollectionNgay18_3.deps.json
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\bin\Debug\net10.0\BaiTapGenericCollectionNgay18_3.runtimeconfig.json
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\bin\Debug\net10.0\BaiTapGenericCollectionNgay18_3.dll
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\bin\Debug\net10.0\BaiTapGenericCollectionNgay18_3.pdb
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\BaiTapGenericCollectionNgay18_3.GeneratedMSBuildEditorConfig.editorconfig
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\BaiTapGenericCollectionNgay18_3.AssemblyInfoInputs.cache
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\BaiTapGenericCollectionNgay18_3.AssemblyInfo.cs
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\BaiTapGenericCollectionNgay18_3.csproj.CoreCompileInputs.cache
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\BaiTapGenericCollectionNgay18_3.dll
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\refint\BaiTapGenericCollectionNgay18_3.dll
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\BaiTapGenericCollectionNgay18_3.pdb
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\BaiTapGenericCollectionNgay18_3.genruntimeconfig.cache
+D:\ngocthinh\LTC#\BaiTapGenericCollectionNgay18_3\BaiTapGenericCollectionNgay18_3\obj\Debug\net10.0\ref\BaiTapGenericCollectionNgay18_3.dll
